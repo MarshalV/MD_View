@@ -17,7 +17,6 @@ from PyQt5.QtWidgets import (
     QVBoxLayout,
     QWidget,
 )
-
 from markdown import markdown
 from docx import Document
 from html2docx import html2docx
